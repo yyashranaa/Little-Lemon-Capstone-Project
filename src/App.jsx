@@ -4,6 +4,8 @@ import Home from "./components/pages/Home/Home";
 import Reservations from "./components/pages/Reservations/Reservations";
 import ConfirmedReservation from "./components/pages/Reservations/confirmedReservation";
 import NotFound from "./components/pages/NotFound/NotFound";
+import Login from "./components/pages/Login/Login";
+import Signup from "./components/pages/Signup/Signup";
 
 const App = () => {
   return (
@@ -12,6 +14,8 @@ const App = () => {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/home" element={<Home />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/signup" element={<Signup />} />
           <Route path="/reservations" element={<Reservations />} />
           <Route
             path="/confirmedReservation"

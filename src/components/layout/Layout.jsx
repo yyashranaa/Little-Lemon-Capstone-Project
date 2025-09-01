@@ -33,6 +33,11 @@ const Layout = ({ children }) => {
       path: "/login",
       hashLink: false,
     },
+    {
+      name: "Sign Up",          // Added Sign Up link
+      path: "/signup",
+      hashLink: false,
+    },
   ];
 
   return (
