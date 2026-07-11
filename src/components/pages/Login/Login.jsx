@@ -10,15 +10,14 @@ const Login = () => {
 
   const handleLogin = (e) => {
     e.preventDefault();
-
-    // Get users from localStorage
+    
     const users = JSON.parse(localStorage.getItem("users")) || [];
     const user = users.find(
       (u) => u.email === email && u.password === password
     );
 
     if (user) {
-      navigate("/"); // login success
+      navigate("/");
     } else {
       setError("Invalid email or password");
     }
